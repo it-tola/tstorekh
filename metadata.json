@@ -1,0 +1,6 @@
+{
+  "name": "AngkorMart — Cambodia Universal Marketplace",
+  "description": "Cambodian online marketplace and administration suite with KHR/USD dual currency, Khmer & English support, Cloud SQL PostgreSQL, and Bakong KHQR payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

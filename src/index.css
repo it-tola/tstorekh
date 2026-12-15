@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Inter', 'Kantumruy Pro', system-ui, sans-serif;
+  --font-sans: 'Inter', 'Kantumruy Pro', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --text-xs: 1rem;
+  --text-xs--line-height: 1.5rem;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.5rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5rem;
+}
+
+@layer base {
+  html,
+  body {
+    font-size: 16px;
+    font-family: 'Inter', 'Kantumruy Pro', system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Inter', 'Kantumruy Pro', system-ui, sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
