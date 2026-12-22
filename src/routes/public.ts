@@ -54,7 +54,7 @@ publicRouter.get('/settings/public', async (_req: Request, res: Response) => {
       store: map['store_info'] || {},
       delivery: map['delivery_settings'] || {},
       bakong: {
-        merchantName: (map['bakong_merchant'] as Record<string, unknown> | undefined)?.['merchantName'] || 'AngkorMart Cambodia',
+        merchantName: (map['bakong_merchant'] as Record<string, unknown> | undefined)?.['merchantName'] || 'tsorekh Cambodia',
         acquiringBank: (map['bakong_merchant'] as Record<string, unknown> | undefined)?.['acquiringBank'] || 'ACLEDA Bank Plc.',
         qrExpiryMinutes: (map['bakong_merchant'] as Record<string, unknown> | undefined)?.['qrExpiryMinutes'] || 15,
       },

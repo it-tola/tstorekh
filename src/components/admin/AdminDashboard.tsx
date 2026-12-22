@@ -299,7 +299,7 @@ function AdminReportsView() {
     const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `angkormart-financial-report-${range}.csv`;
+    a.download = `tsorekh-financial-report-${range}.csv`;
     a.click();
   };
 
@@ -620,7 +620,7 @@ function AdminSettingsView() {
             <input
               value={String(bakongInfo['bakongAccountId'] || '')}
               onChange={(e) => setBakongInfo({ ...bakongInfo, bakongAccountId: e.target.value })}
-              placeholder="Bakong Account ID (e.g. angkormart@aclb)"
+              placeholder="Bakong Account ID (e.g. tsorekh@aclb)"
               className="w-full px-3 py-2 border border-slate-200 rounded-lg font-mono-num"
             />
             <input
@@ -707,7 +707,7 @@ export function AdminDashboard() {
       <div className="min-h-screen bg-slate-950 flex items-center justify-center p-4">
         <div className="max-w-md w-full bg-white rounded-2xl p-8 space-y-5 text-center">
           <Lock className="w-10 h-10 text-slate-900 mx-auto" />
-          <h1 className="font-display text-2xl font-bold text-slate-900">AngkorMart Operations Console</h1>
+          <h1 className="font-display text-2xl font-bold text-slate-900">tsorekh Operations Console</h1>
           <p className="text-sm text-slate-600">
             Authorized staff sign-in required. Sign in with your staff Google account to access /admin.
           </p>
@@ -852,7 +852,7 @@ export function AdminDashboard() {
       >
         <div>
           <div className="h-16 px-5 border-b border-slate-800 flex items-center justify-between">
-            <span className="font-display font-bold text-white tracking-tight">AngkorMart Admin</span>
+            <span className="font-display font-bold text-white tracking-tight">tsorekh Admin</span>
             <button type="button" onClick={() => setSidebarOpen(false)} className="lg:hidden text-slate-400">
               <X className="w-5 h-5" />
             </button>

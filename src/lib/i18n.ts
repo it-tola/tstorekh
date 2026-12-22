@@ -48,7 +48,7 @@ export const CAMBODIA_PROVINCES = [
 
 const DICT = {
   km: {
-    brand: 'AngkorMart',
+    brand: 'tsorekh',
     navHome: 'ទំព័រដើម',
     navCatalog: 'ទំនិញទាំងអស់',
     navCategories: 'ប្រភេទទំនិញ',
@@ -81,7 +81,7 @@ const DICT = {
     total: 'ទឹកប្រាក់ត្រូវបង់សរុប',
   },
   en: {
-    brand: 'AngkorMart',
+    brand: 'tsorekh',
     navHome: 'Home',
     navCatalog: 'Catalog',
     navCategories: 'Categories',

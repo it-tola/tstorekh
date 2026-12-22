@@ -629,8 +629,8 @@ export function CheckoutAndPaymentPage() {
                   </li>
                   <li>
                     {lang === 'km'
-                      ? 'ផ្ទៀងផ្ទាត់ឈ្មោះ AngkorMart Cambodia និងចំនួនប្រាក់ជាប្រាក់រៀល រួចបញ្ជាក់ការបង់ប្រាក់។'
-                      : 'Confirm merchant AngkorMart Cambodia and exact KHR amount, then authorize payment.'}
+                      ? 'ផ្ទៀងផ្ទាត់ឈ្មោះ tsorekh Cambodia និងចំនួនប្រាក់ជាប្រាក់រៀល រួចបញ្ជាក់ការបង់ប្រាក់។'
+                      : 'Confirm merchant tsorekh Cambodia and exact KHR amount, then authorize payment.'}
                   </li>
                   <li>
                     {lang === 'km'

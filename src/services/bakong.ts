@@ -39,7 +39,7 @@ export interface KhqrMerchantConfig {
 export function getBakongMerchantConfig(override?: Partial<KhqrMerchantConfig>): KhqrMerchantConfig {
   return {
     bakongAccountId: override?.bakongAccountId || process.env['BAKONG_ACCOUNT_ID'] || 'angkormart@aclb',
-    merchantName: override?.merchantName || process.env['BAKONG_MERCHANT_NAME'] || 'AngkorMart Cambodia',
+    merchantName: override?.merchantName || process.env['BAKONG_MERCHANT_NAME'] || 'tsorekh Cambodia',
     merchantCity: override?.merchantCity || process.env['BAKONG_MERCHANT_CITY'] || 'Phnom Penh',
     merchantId: override?.merchantId || process.env['BAKONG_MERCHANT_ID'] || 'AMKH0001',
     acquiringBank: override?.acquiringBank || process.env['BAKONG_ACQUIRING_BANK'] || 'ACLEDA Bank Plc.',
@@ -73,7 +73,7 @@ export async function generateOrderKhqr(params: {
       currency: khqrData.currency.khr,
       amount,
       billNumber: params.orderNumber.slice(0, 25),
-      storeLabel: 'AngkorMart Online',
+      storeLabel: 'tsorekh Online',
       terminalLabel: 'WEB-KHQR',
       expirationTimestamp: params.expiresAt.getTime(),
     },

@@ -569,10 +569,10 @@ async function runSeed(): Promise<void> {
       {
         key: 'store_info',
         valueJson: {
-          storeName: 'AngkorMart Cambodia',
-          storeNameKm: 'អង្គរម៉ាត កម្ពុជា',
-          supportEmail: 'support@angkormart.kh',
-          supportPhone: '+855 23 998 400',
+          storeName: 'tsorekh Cambodia',
+          storeNameKm: 'tsorekh កម្ពុជា',
+          supportEmail: 'namtola.kh@gmail.com',
+          supportPhone: '+855 887991349',
           address: 'No. 42 Preah Norodom Blvd, Sangkat Phsar Thmei 3, Khan Daun Penh, Phnom Penh',
           exchangeRateKhrPerUsd: 4100,
           maintenanceMode: false,
@@ -591,7 +591,7 @@ async function runSeed(): Promise<void> {
         key: 'bakong_merchant',
         valueJson: {
           bakongAccountId: process.env['BAKONG_ACCOUNT_ID'] || 'angkormart@aclb',
-          merchantName: process.env['BAKONG_MERCHANT_NAME'] || 'AngkorMart Cambodia',
+          merchantName: process.env['BAKONG_MERCHANT_NAME'] || 'tsorekh Cambodia',
           merchantCity: process.env['BAKONG_MERCHANT_CITY'] || 'Phnom Penh',
           merchantId: process.env['BAKONG_MERCHANT_ID'] || 'AMKH0001',
           acquiringBank: process.env['BAKONG_ACQUIRING_BANK'] || 'ACLEDA Bank Plc.',

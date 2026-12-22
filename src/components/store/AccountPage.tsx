@@ -127,7 +127,7 @@ export function AccountPage() {
         <div className="bg-white border border-[#E5E5E0] rounded-2xl p-8 space-y-4">
           <User className="w-10 h-10 text-green-600 mx-auto" />
           <h1 className="font-display text-2xl font-bold text-neutral-900">
-            {lang === 'km' ? 'ចូលគណនី AngkorMart របស់អ្នក' : 'Sign in to Your Account'}
+            {lang === 'km' ? 'ចូលគណនី tsorekh របស់អ្នក' : 'Sign in to Your Account'}
           </h1>
           <p className="text-sm text-neutral-600">
             {lang === 'km'

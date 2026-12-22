@@ -78,7 +78,7 @@ export function AdminProductsView() {
     const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `angkormart-products-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `tsorekh-products-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
   };
 
@@ -436,7 +436,7 @@ export function AdminOrdersView() {
     const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `angkormart-orders-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `tsorekh-orders-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
   };
 

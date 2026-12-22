@@ -15,7 +15,7 @@ function StoreFooter() {
     <footer className="border-t border-[#E5E5E0] bg-white mt-16 print:hidden">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 py-10 grid grid-cols-1 md:grid-cols-4 gap-8 text-sm">
         <div className="space-y-2">
-          <div className="font-display font-bold text-lg text-neutral-900">AngkorMart</div>
+          <div className="font-display font-bold text-lg text-neutral-900">tsorekh</div>
           <p className="text-xs text-neutral-600 leading-relaxed">
             {lang === 'km'
               ? 'ផ្សារទំនើបអនឡាញកម្ពុជា ជាមួយការទូទាត់ Bakong KHQR និងការដឹកជញ្ជូន ២៥ ខេត្ត-ក្រុង។'
@@ -36,8 +36,8 @@ function StoreFooter() {
           <div className="font-semibold text-neutral-900 text-xs uppercase tracking-wider">Phnom Penh Support</div>
           <ul className="space-y-1.5 text-xs text-neutral-600">
             <li>No. 42 Preah Norodom Blvd, Phnom Penh</li>
-            <li className="font-mono-num">+855 23 998 400</li>
-            <li>support@angkormart.kh</li>
+            <li className="font-mono-num">+855 887991349</li>
+            <li>namtola.kh@gmail.com</li>
           </ul>
         </div>
 
@@ -50,7 +50,7 @@ function StoreFooter() {
         </div>
       </div>
       <div className="border-t border-[#EEEEEA] py-4 px-4 text-center text-xs text-neutral-500">
-        © {new Date().getFullYear()} AngkorMart Cambodia. All rights reserved.
+        © {new Date().getFullYear()} tsorekh Cambodia. All rights reserved.
       </div>
     </footer>
   );

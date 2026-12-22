@@ -68,7 +68,7 @@ export function AdminPaymentsView() {
     const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `angkormart-khqr-payments-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `tsorekh-khqr-payments-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
   };
 

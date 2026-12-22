@@ -46,7 +46,7 @@ export function HomePage() {
     notify(
       lang === 'km'
         ? 'សូមអរគុណ! លោកអ្នកនឹងទទួលបានព័ត៌មានបញ្ចុះតម្លៃពិសេស។'
-        : 'Subscribed to AngkorMart weekly Cambodia marketplace offers.',
+        : 'Subscribed to tsorekh weekly Cambodia marketplace offers.',
       'success',
     );
   };
